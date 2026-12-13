@@ -1,0 +1,107 @@
+<html>
+    <head>
+        <style>
+            .container{
+                display: grid;
+                grid-template-columns: 300px 1fr 1fr 1fr;
+                grid-template-rows: 150px 300px 300px 150px;
+                grid-template-areas:"nav header header header" "sidebar content content content" "sidebar card1 card2 card3" "footer footer footer footer";
+                gap: 5px;
+                background-color: darkblue;
+                padding: 10px;
+                color: black;
+            }
+            .container div.nav{
+                grid-area: nav;
+                display: grid;
+            }
+            .container div.header{
+                grid-area: header;
+                display: grid;
+                text-align: center;
+            }
+            .container div.sidebar{
+                grid-area: sidebar;
+                display: grid;
+            }
+            .container div.sidebar img{
+                width: 100%;
+                height: 100%;
+            }
+            .container div.content{
+                grid-area: content;
+                display: grid;
+                text-size-adjust: auto;
+            }
+            .container div.card1{
+                grid-area: card1;
+                display: grid;
+            }
+             .container div.card2{
+                grid-area: card2;
+                display: grid;
+            }
+             .container div.card3{
+                grid-area: card3;
+                display: grid;
+            }
+            .container div.footer{
+                grid-area: footer;
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .container div{
+                background-color: white;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav">
+                <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYBb2alNapZElsYx5Ct925NX6fGfrLHZARd-xXRq0VvA&s=10" height="100px" width="200px"></div>
+            </div>
+            <div class="header">
+                <h1>Main Cast & Characters</h1>
+            </div>
+            <div class="sidebar">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBjlA6kNxZDy1azMP6ukr-X8rZdl42mY1SAv_6ML59Hg&s=10">
+            </div>
+            <div class="content">
+                <text>
+                    The Royal Sisters of Arendelle: At the heart of Frozen is the complex relationship between Queen Elsa and Princess Anna. Originally conceived as a villain in early drafts, Elsa was rewritten as a sympathetic, misunderstood hero struggling to control her cryokinetic powers while protecting the people she loves.<br><br>
+                    Fearless Optimism vs. Fearful Isolation: While Elsa isolates herself out of fear of hurting others, Anna remains relentlessly optimistic, clumsy, and fiercely loyal. Her willingness to brave a lethal blizzard without powers or survival gear defines her heroism.<br><br>
+                    Supporting Cast & Twist Villain: Alongside the sisters are rugged mountain man Kristoff, his expressive reindeer Sven, and the magical snowman Olaf. Standing in their way is Prince Hans of the Southern Isles—a charming suitor who is revealed to be a manipulative schemer plotting to seize Arendelle's throne.
+                </text>
+            </div>
+            <div class="card1">
+                <ul>
+                    <li><h3>Queen Elsa</h3></li>
+                    <li>Voiced by: Idina Menzel</li>
+                    <li>Born with magical ice and snow powers, she learns that love—not fear—is the key to controlling her gifts.</li>
+                </ul>
+            </div>
+            <div class="card2">
+                <ul>
+                    <li><h3>Princess Anna</h3></li>
+                    <li>Voiced by: Kristen Bell</li>
+                    <li>Elsa’s energetic younger sister who risks her life to reunite her family and save Arendelle from eternal winter.</li>
+                </ul>
+            </div>
+            <div class="card3">
+                <ul>
+                    <li><h3>Kristoff, Sven & Olaf</h3></li>
+                    <li>Voiced by: Jonathan Groff & Josh Gad</li>
+                    <li>An honest ice harvester, his carrot-loving reindeer, and an innocent snowman who dreams of experiencing summer.</li>
+                </ul>
+            </div>
+            <div class="footer">
+                <a href="grid.html">first page</a>
+                <a href="grid2.html">second page</a>
+                <a href="grid3.html">third page</a>
+                <a href="grid4.html">fourth page</a>
+            </div>
+        </div>
+    </body>
+</html>
+

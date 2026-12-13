@@ -1,0 +1,105 @@
+<html>
+    <head>
+        <style>
+            .container{
+                display: grid;
+                grid-template-columns: 300px 1fr 1fr 1fr;
+                grid-template-rows: 150px 300px 300px 150px;
+                grid-template-areas:"nav header header header" "sidebar content content content" "sidebar card1 card2 card3" "footer footer footer footer";
+                gap: 5px;
+                background-color: darkblue;
+                padding: 10px;
+                color: black;
+            }
+            .container div.nav{
+                grid-area: nav;
+                display: grid;
+            }
+            .container div.header{
+                grid-area: header;
+                display: grid;
+                text-align: center;
+            }
+            .container div.sidebar{
+                grid-area: sidebar;
+                display: grid;
+            }
+            .container div.sidebar img{
+                width: 100%;
+                height: 100%;
+            }
+            .container div.content{
+                grid-area: content;
+                display: grid;
+                text-size-adjust: auto;
+            }
+            .container div.card1{
+                grid-area: card1;
+                display: grid;
+            }
+             .container div.card2{
+                grid-area: card2;
+                display: grid;
+          
+            }
+             .container div.card3{
+                grid-area: card3;
+                display: grid;
+       
+            }
+            .container div.footer{
+                grid-area: footer;
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .container div{
+                background-color: white;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav">
+                <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYBb2alNapZElsYx5Ct925NX6fGfrLHZARd-xXRq0VvA&s=10" height="100px" width="200px"></div>
+            </div>
+            <div class="header">
+                <h1>Behind-the-Scenes & Fun Facts</h1>
+            </div>
+            <div class="sidebar">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjJd0gAt1ri_PEYgcmytxYlCHLNaliM3BHm2CEok_vgw&s=10">
+            </div>
+            <div class="content">
+                <text>
+                    How One Song Changed the Entire Movie: Originally, Elsa was written as an evil villain with spiky blue hair. However, when songwriters Kristen Anderson-Lopez and Robert Lopez wrote "Let It Go," the filmmakers realized the song was so empowering and relatable that they rewrote the entire script to make Elsa a sympathetic hero.<br><br>
+                    Real Reindeer in the Studio: To animate Sven's movements accurately, Disney animators brought a live reindeer named Sage into the studio. They noticed that reindeer scratch behind their ears with their back legs just like dogs—a behavior they gave to Sven.<br><br>
+                    Custom Snow Software: Animators built a brand-new snow simulation program called Matterhorn just for this movie, capable of generating over 2,000 unique snowflake shapes. Additionally, Elsa has 420,000 CGI strands of hair—nearly four times more than Rapunzel had in Tangled
+                </text>
+            </div>
+            <div class="card1">
+                <ul>
+                    <li><h3>Hidden Character Names</h3></li>
+                    <li>Say "Hans, Kristoff, Anna, Sven" out loud quickly—it sounds just like Hans Christian Andersen the author of "The Snow Queen"</li>
+                </ul>
+            </div>
+            <div class="card2">
+                <ul>
+                    <li><h3>Rapunzel Cameo</h3></li>
+                    <li>During the song "For the First Time in Forever," Rapunzel and Flynn Rider from "Tangled"can briefly be seen entering the castle gates.</li>
+                </ul>
+            </div>
+            <div class="card3">
+                <ul>
+                    <li><h3>First Female Director</h3></li>
+                    <li>Jennifer Lee became the first woman to direct a full-length Walt Disney Animation Studios feature film and the first to win an Oscar for it.</li>
+                </ul>
+            </div>
+            <div class="footer">
+                <a href="grid.html">first page</a>
+                <a href="grid2.html">second page</a>
+                <a href="grid3.html">third page</a>
+                <a href="grid4.html">fourth page</a>
+            </div>
+        </div>
+    </body>
+</html>

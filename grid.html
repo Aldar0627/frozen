@@ -1,0 +1,107 @@
+<html>
+    <head>
+        <style>
+            .container{
+                display: grid;
+                grid-template-columns: 300px 1fr 1fr 1fr;
+                grid-template-rows: 150px 300px 300px 150px;
+                grid-template-areas:"nav header header header" "sidebar content content content" "sidebar card1 card2 card3" "footer footer footer footer";
+                gap: 5px;
+                background-color: darkblue;
+                padding: 10px;
+                color: black;
+            }
+            .container div.nav{
+                grid-area: nav;
+                display: grid;
+            }
+            .container div.header{
+                grid-area: header;
+                display: grid;
+                text-align: center;
+            }
+            .container div.sidebar{
+                grid-area: sidebar;
+                display: grid;
+            }
+            .container div.sidebar img{
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            .container div.content{
+                grid-area: content;
+                display: grid;
+                text-size-adjust: auto;
+            }
+            .container div.card1{
+                grid-area: card1;
+                display: grid;
+            }
+             .container div.card2{
+                grid-area: card2;
+                display: grid;
+            }
+             .container div.card3{
+                grid-area: card3;
+                display: grid;
+            }
+            .container div.footer{
+                grid-area: footer;
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .container div{
+                background-color: white;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav">
+                <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYBb2alNapZElsYx5Ct925NX6fGfrLHZARd-xXRq0VvA&s=10" height="100px" width="200px"></div>
+            </div>
+            <div class="header">
+                <h1>Introduction & Story Overview</h1>
+            </div>
+            <div class="sidebar">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqgP_XuQLog6uUgfi90BJxRq6dUgkkFmMo-nkZGf4vrQ&s=10">
+            </div>
+            <div class="content">
+                <text>
+                    The Foreboding Opening: The film opens on a frozen mountain lake where ice harvesters—including young Kristoff and baby reindeer Sven—saw blocks of ice while singing "Frozen Heart", warning of the beauty and danger of ice magic.<br><br>
+                    Childhood Magic & Tragedy: Inside Arendelle’s castle, young Elsa delights her little sister Anna with an indoor winter playground until she slips and accidentally strikes Anna in the head with a bolt of magic.<br><br>
+                    Isolation Behind Closed Gates: Troll leader Grand Pabbie heals Anna and erases her memories of magic, warning that fear will be Elsa’s greatest enemy. King Agnarr and Queen Iduna lock the castle gates, separate the sisters, and teach Elsa to "conceal, don't feel"—leaving Anna lonely for years, even after their parents perish at sea.<br><br>
+                    Coronation & Eternal Winter: On Elsa’s coronation day, Anna impulsively agrees to marry Prince Hans. When Elsa refuses to bless the match and loses emotional control, she accidentally exposes her powers to the terrified kingdom, flees to the North Mountain to build an ice palace, and unknowingly traps Arendelle in an endless midsummer freeze.<br><br>
+                    A Twist on True Love: Anna teams up with Kristoff, Sven, and Olaf to bring Elsa home, only to be struck in the heart by Elsa’s magic and betrayed by Hans. Subverting classic fairy-tale tropes, the curse is broken not by a prince’s kiss, but by sisterly self-sacrifice when Anna throws herself in front of Hans's sword to save Elsa—proving that love thaws fear.
+                </text>
+            </div>
+            <div class="card1">
+                <ul>
+                    <li><h3>Disney's 53rd Animated Feature</h3></li>
+                    <li>Released in November 2013 and loosely inspired by Hans Christian Andersen’s classic fairy tale,"The Snow Queen".</li>
+                </ul>
+            </div>
+            <div class="card2">
+                <ul>
+                    <li><h3>Setting: Kingdom of Arendelle</h3></li>
+                    <li>The visual design, architecture, and fjord landscapes were heavily inspired by real-world locations in Norway.</li>
+                </ul>
+            </div>
+            <div class="card3">
+                <ul>
+                    <li><h3>Core Theme: Familial Love</h3></li>
+                    <li>Broke traditional Disney conventions by making sisterly love—rather than romantic love—the key to breaking the curse.</li>
+                </ul>
+            </div>
+            <div class="footer">
+                <a href="grid.html">first page</a>
+                <a href="grid2.html">second page</a>
+                <a href="grid3.html">third page</a>
+                <a href="grid4.html">fourth page</a>
+            </div>
+        </div>
+    </body>
+</html>
+

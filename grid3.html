@@ -1,0 +1,103 @@
+<html>
+    <head>
+        <style>
+            .container{
+                display: grid;
+                grid-template-columns: 300px 1fr 1fr 1fr;
+                grid-template-rows: 150px 300px 300px 150px;
+                grid-template-areas:"nav header header header" "sidebar content content content" "sidebar card1 card2 card3" "footer footer footer footer";
+                gap: 5px;
+                background-color: darkblue;
+                padding: 10px;
+                color: black;
+            }
+            .container div.nav{
+                grid-area: nav;
+                display: grid;
+            }
+            .container div.header{
+                grid-area: header;
+                display: grid;
+                text-align: center;
+            }
+             .container div.sidebar{
+                grid-area: sidebar;
+                display: grid;
+            }
+            .container div.sidebar img{
+                width: 100%;
+                height: 100%;
+            }
+            .container div.content{
+                grid-area: content;
+                display: grid;
+                text-size-adjust: auto;
+            }
+            .container div.card1{
+                grid-area: card1;
+                display: grid;
+            }
+             .container div.card2{
+                grid-area: card2;
+                display: grid;
+            }
+             .container div.card3{
+                grid-area: card3;
+                display: grid;
+            }
+            .container div.footer{
+                grid-area: footer;
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .container div{
+                background-color: white;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav">
+                <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYBb2alNapZElsYx5Ct925NX6fGfrLHZARd-xXRq0VvA&s=10" height="100px" width="200px"></div>
+            </div>
+            <div class="header">
+                <h1>Box Office Profits & Franchise Revenue</h1>
+            </div>
+            <div class="sidebar">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_1OotSqqtjTrFyfJ3uvvo8i7wWDRUmLSF6eV28K9ukw&s=10">
+            </div>
+            <div class="content">
+                <text>
+                    Unprecedented Box Office Run: Produced on a budget of $150 million, Frozen became a runaway financial juggernaut. Unlike most blockbusters that peak in their opening weekend, word-of-mouth buzz and viral covers of "Let It Go" kept it in the box office top ten for 16 consecutive weeks.<br><br>
+                    Record-Breaking Global Earnings: The original 2013 film grossed over $1.28 billion worldwide ($400.7 million domestically and $880 million internationally), making it the highest-grossing animated film of all time upon release and the #1 highest-grossing film of 2013.<br><br>
+                    A Multi-Billion Dollar Empire: Beyond ticket sales, Frozen generated billions through merchandise, home video sales, a hit Broadway musical, theme park attractions, and its 2019 sequel <em>Frozen II</em>, which grossed an additional $1.45 billion globally.
+                </text>
+            </div>
+            <div class="card1">
+                <ul>
+                    <li><h3>$1.28 Billion Box Office</h3></li>
+                    <li>Earned over 8.5 times its $150 million production budget during its original theatrical run.</li>
+                </ul>
+            </div>
+            <div class="card2">
+                <ul>
+                    <li><h3>$10+ Billion Merchandise</h3></li>
+                    <li>Over 3 million Elsa and Anna dresses were sold in North America alone within the first year of release.</li>
+                </ul>
+            </div>
+            <div class="card3">
+                <ul>
+                    <li><h3>Sequel & Soundtrack Sales</h3></li>
+                    <li>Frozen II earned $1.45B worldwide, while the original soundtrack sold over 10 million copies globally.</li>
+                </ul>
+            </div>
+            <div class="footer">
+                <a href="grid.html">first page</a>
+                <a href="grid2.html">second page</a>
+                <a href="grid3.html">third page</a>
+                <a href="grid4.html">fourth page</a>
+            </div>
+        </div>
+    </body>
+</html>
